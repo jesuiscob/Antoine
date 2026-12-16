@@ -1,9 +1,9 @@
-<h1 align="center">👋 Salut, moi c'est Antoine</h1>
+<h1 align="center"> Salut, moi c'est Antoine</h1>
 
 <p align="center">
   18 ans · étudiant en <b>BTS CIEL</b> (Cybersécurité, Informatique et Réseaux, Électronique)<br>
   Passionné de <b>pentesting</b>, de sécurité réseau et d'<b>ethical hacking</b><br>
-  🎯 Objectif : devenir <b>pentester professionnel</b> · 🔎 en recherche d'un <b>stage</b>
+   Objectif : devenir <b>pentester professionnel</b> ·  en recherche d'un <b>stage</b>
 </p>
 
 <p align="center">
@@ -16,12 +16,12 @@
 
 ---
 
-### 🚀 Mes projets
+###  Mes projets
 
 **[🖥️ Serveur maison](https://github.com/jesuiscob/Serveur-maison)** — j'ai transformé un vieux PC en serveur Linux complet, accessible de partout, avec un panneau de gestion web que j'ai développé.
 > Accès distant sécurisé (SSH, VPN, HTTPS) · supervision · partage de fichiers · Fail2ban · Pi-hole · pare-feu · **labo de pentest** (DVWA, Juice Shop) dans Docker · sauvegardes et déploiement automatiques.
 
-**[🛡️ CyberCrew](https://github.com/jesuiscob/cyberccrew)** — une plateforme pour connecter les entreprises et les professionnels de la cybersécurité.
+**[ CyberCrew](https://github.com/jesuiscob/cyberccrew)** — une plateforme pour connecter les entreprises et les professionnels de la cybersécurité.
 
 ---
 
